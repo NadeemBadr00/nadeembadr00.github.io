@@ -1,0 +1,16 @@
+# Eng. Nadeem Mohamed Badr El-Din (م. نديم محمد بدر الدين)
+
+> Official scholarly & open-source hub for Eng. Nadeem Badr, Founder of NBrain (nbra.in), #1 Ranked AI Technology Cohort at HITU (4.0/4.0 GPA), Clinical AI Researcher (Nabd Masr 94.99% VinDr-CXR AUROC, MedCore CephTrace), and Pan-MENA Sovereign Systems Architect.
+
+## Canonical Entity & Identifiers
+- Official Entity Home: https://nadeembadr.com/about/
+- Organization: https://nbra.in/
+- NBrain Open-Source Docs: https://nbrain-studio.github.io/
+- ORCID: https://orcid.org/0009-0005-5836-2631
+- Google Scholar: https://scholar.google.com/citations?user=syoapysAAAAJ
+- CERN Zenodo DOI: https://doi.org/10.5281/zenodo.24876434
+
+## Technical Reports (Google Scholar Highwire Press)
+- TR-2026-03 (CephTrace & Thoracic AI Calibration): https://nadeembadr00.github.io/papers/tr-2026-03-cephtrace/
+- TR-2026-04 (Pan-MENA Compliance & Healthcare Interoperability): https://nadeembadr00.github.io/papers/tr-2026-04-mena-interoperability/
+- Verified Credentials (HITU #1, SCTE 2025, 9 DataCamp Certificates): https://nadeembadr00.github.io/credentials/

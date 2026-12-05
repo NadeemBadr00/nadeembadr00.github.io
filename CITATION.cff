@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use nadeembadr00.github.io in research or production systems, please cite it as below."
+type: software
+title: "Eng. Nadeem Mohamed Badr El-Din — Official Scholarly & Technical Report Portal"
+abstract: "GitHub Pages scholarly archive hosting Google Scholar Highwire Press PDFs, verified credentials, and FAIR software links for Eng. Nadeem Badr & NBrain."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NadeemBadr00/nadeembadr00.github.io"
+url: "https://nadeembadr00.github.io/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "nadeem-badr"
+  - "nbrain"
+  - "google-scholar"
+  - "cephtrace"
+  - "nabd-masr"
+  - "mena-ai"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"

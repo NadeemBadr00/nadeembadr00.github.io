@@ -1,0 +1,28 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Eng. Nadeem Mohamed Badr El-Din — Research & Open-Source Feed",
+  "home_page_url": "https://nadeembadr00.github.io/",
+  "feed_url": "https://nadeembadr00.github.io/feed.json",
+  "authors": [
+    {
+      "name": "Nadeem Mohamed Badr El-Din",
+      "url": "https://nadeembadr.com/about/"
+    }
+  ],
+  "items": [
+    {
+      "id": "NBRAIN-TR-2026-03",
+      "url": "https://nadeembadr00.github.io/papers/tr-2026-03-cephtrace/",
+      "title": "Deterministic Sub-Millimeter Float64 Cephalometric Geometry and Temperature-Scaled Thoracic AI Calibration in Clinical Workflows",
+      "content_text": "This technical report documents the deterministic IEEE-754 float64 orthodontic landmark geometry engine powering MedCore CephTrace across 29 cranial, skeletal, dental, and soft-tissue landmarks (SNA, SNB, ANB, FMA, SN-GoGn, IMPA, Interincisal Angle, and orthogonal Wits Appraisal) alongside exact Wilcoxon-Mann-Whitney AUROC, Expected Calibration Error (ECE), Brier score, and NLL temperature-scaling calibration pipelines validated in the Nabd Masr thoracic radiography system (94.99% Mean AUROC on VinDr-CXR across 14 pathologies). Companion zero-dependency Python (nbrain-cephtrace-geo) and Go (nbrain-clinical-ai-go) implementations and a 250-case public Kaggle benchmark ensure full reproducibility without proprietary black-box drift.",
+      "date_published": "2026-12-06T01:30:00Z"
+    },
+    {
+      "id": "NBRAIN-TR-2026-04",
+      "url": "https://nadeembadr00.github.io/papers/tr-2026-04-mena-interoperability/",
+      "title": "Cross-Runtime Sovereign Digital Compliance and Healthcare Interoperability in MENA: Unified Algorithms for Saudi ZATCA, Egypt ETA, UAE Peppol PINT-AE, NPHIES, and NABIDH",
+      "content_text": "Enterprise software deployed across Saudi Arabia, Egypt, the United Arab Emirates, Bahrain, Jordan, and Oman must satisfy strict statutory e-invoicing and clinical data exchange specifications across heterogeneous backend runtimes. This technical report specifies a unified, zero-dependency, integer minor-unit algorithmic architecture implemented identically across Go, TypeScript/Edge, Swift, Python, Rust, PHP/Laravel, .NET C#, and Dart/Flutter by NBrain (nbra.in), covering Saudi ZATCA Phase 1/2 TLV QR, Egypt ETA canonical SHA-256 receipts, UAE Peppol PINT-AE (5% VAT), Bahrain NBR (10% VAT), Saudi CHI NPHIES FHIR R4, and UAE DHA NABIDH / Malaffi.",
+      "date_published": "2026-12-06T01:30:00Z"
+    }
+  ]
+}
