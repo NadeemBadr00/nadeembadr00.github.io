@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nadeembadr00.github.io/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/ar/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://nadeembadr00.github.io/credentials/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/citations.bib</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/citations.ris</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/csl-data.json</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/papers/nabd-masr-cxr-sota/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/papers/zenodo-24876434-zatca-mcp/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://nadeembadr00.github.io/papers/tr-2026-03-cephtrace/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://nadeembadr00.github.io/papers/tr-2026-04-mena-interoperability/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://nadeembadr00.github.io/papers/zenodo-24876434-zatca-mcp/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://nadeembadr00.github.io/papers/nabd-masr-cxr-sota/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/papers/tr-2026-05-webassembly-edge/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/papers/tr-2026-06-agentic-discovery/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/papers/tr-2026-07-sovereign-cloud-gateway/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://nadeembadr00.github.io/papers/tr-2026-08-umm-alqura-settlement/</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>

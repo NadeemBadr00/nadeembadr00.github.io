@@ -20,3 +20,15 @@ This technical report documents the deterministic IEEE-754 float64 orthodontic l
 
 ## TR-2026-04 Abstract
 Enterprise software deployed across Saudi Arabia, Egypt, the United Arab Emirates, Bahrain, Jordan, and Oman must satisfy strict statutory e-invoicing and clinical data exchange specifications across heterogeneous backend runtimes. This technical report specifies a unified, zero-dependency, integer minor-unit algorithmic architecture implemented identically across Go, TypeScript/Edge, Swift, Python, Rust, PHP/Laravel, .NET C#, and Dart/Flutter by NBrain (nbra.in), covering Saudi ZATCA Phase 1/2 TLV QR, Egypt ETA canonical SHA-256 receipts, UAE Peppol PINT-AE (5% VAT), Bahrain NBR (10% VAT), Saudi CHI NPHIES FHIR R4, and UAE DHA NABIDH / Malaffi.
+
+
+## Wave 2 Technical Reports (TR-2026-05..08) & Zotero Feeds
+- NBRAIN-TR-2026-05: Zero-Copy WebAssembly Execution for Deterministic Financial and Clinical Validation at the Browser Edge (https://nadeembadr00.github.io/papers/tr-2026-05-webassembly-edge/)
+- NBRAIN-TR-2026-06: Unified Agentic Discovery via A2A v1.0 Agent Cards, MCP Server Manifests, W3C WebMCP, and Decentralized Web Identifiers (https://nadeembadr00.github.io/papers/tr-2026-06-agentic-discovery/)
+- NBRAIN-TR-2026-07: Sovereign Cloud Landing Zones and Edge API Gateway Enforcement for Healthcare and FinTech under Saudi PDPL, UAE Federal Decree-Law 45, and HIPAA (https://nadeembadr00.github.io/papers/tr-2026-07-sovereign-cloud-gateway/)
+- NBRAIN-TR-2026-08: Astronomical and Tabular Umm al-Qura Hijri Calendar Determinism and Multi-Market Settlement Arithmetic across GCC and Egyptian Financial Systems (https://nadeembadr00.github.io/papers/tr-2026-08-umm-alqura-settlement/)
+- BibTeX: https://nadeembadr00.github.io/citations.bib
+- CSL-JSON: https://nadeembadr00.github.io/csl-data.json
+- Arabic Hub: https://nadeembadr00.github.io/ar/
+- A2A Agent Card: https://nadeembadr00.github.io/.well-known/agent-card.json
+- W3C DID: https://nadeembadr00.github.io/.well-known/did.json

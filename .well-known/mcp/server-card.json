@@ -1,0 +1,31 @@
+{
+  "schema_version": "2026-01",
+  "name": "Eng. Nadeem Badr Scholarly Agent",
+  "version": "1.0.0",
+  "remote_mcp_endpoint": "https://nbra.in/mcp",
+  "webmcp_playground": "https://nbrain-studio.github.io/playground/",
+  "official_mcp_registry_repo": "https://github.com/NBrain-Studio/nbrain-zatca-mcp",
+  "go_mcp_sdk": "https://pkg.go.dev/github.com/NBrain-Studio/nbrain-mcp-a2a-go",
+  "transport": [
+    "streamable-http",
+    "webmcp-browser"
+  ],
+  "tools": [
+    {
+      "name": "mena_einvoice_validation",
+      "description": "Validates Saudi ZATCA Phase 1/2 TLV, Egypt ETA SHA-256, UAE Peppol PINT-AE, Bahrain 10% VAT, Jordan JoFotara, Oman Fotoora."
+    },
+    {
+      "name": "clinical_ai_interoperability",
+      "description": "Audits DICOM Part-10 PHI headers, computes 29-landmark float64 cephalometrics, and validates Saudi NPHIES & UAE NABIDH/Malaffi."
+    },
+    {
+      "name": "android_16kb_elf64_audit",
+      "description": "Verifies PT_LOAD p_align >= 16384 and virtual/file offset modulo alignment for Google Play 16KB compliance."
+    },
+    {
+      "name": "umm_alqura_settlement",
+      "description": "Converts Saudi Umm al-Qura Hijri/Gregorian dates and computes T+1/T+2 banking settlement days for Saudi, Egypt, and UAE."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "protocolVersion": "1.0",
+  "name": "Eng. Nadeem Badr Scholarly Agent",
+  "description": "Verified scholarly publications, ORCID credentials, and multi-language MENA & Clinical AI open-source catalog of Eng. Nadeem Mohamed Badr El-Din.",
+  "url": "https://nadeembadr00.github.io",
+  "documentationUrl": "https://nbrain-studio.github.io/",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "NBrain",
+    "url": "https://nbra.in/",
+    "founder": "Eng. Nadeem Mohamed Badr El-Din",
+    "founderUrl": "https://nadeembadr.com/about/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "webmcp": true
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/markdown"
+  ],
+  "skills": [
+    {
+      "id": "mena_einvoice_validation",
+      "name": "Pan-MENA E-Invoicing Validator",
+      "description": "Validates Saudi ZATCA Phase 1/2 TLV, Egypt ETA SHA-256, UAE Peppol PINT-AE, Bahrain 10% VAT, Jordan JoFotara, Oman Fotoora.",
+      "tags": [
+        "zatca",
+        "egypt-eta",
+        "peppol",
+        "mena"
+      ]
+    },
+    {
+      "id": "clinical_ai_interoperability",
+      "name": "Clinical DICOM, CephTrace & MENA FHIR",
+      "description": "Audits DICOM Part-10 PHI headers, computes 29-landmark float64 cephalometrics, and validates Saudi NPHIES & UAE NABIDH/Malaffi.",
+      "tags": [
+        "dicom",
+        "cephtrace",
+        "nphies",
+        "nabidh"
+      ]
+    },
+    {
+      "id": "android_16kb_elf64_audit",
+      "name": "Android 16KB ELF64 Alignment Auditor",
+      "description": "Verifies PT_LOAD p_align >= 16384 and virtual/file offset modulo alignment for Google Play 16KB compliance.",
+      "tags": [
+        "android",
+        "16kb",
+        "elf64"
+      ]
+    },
+    {
+      "id": "umm_alqura_settlement",
+      "name": "Umm al-Qura Hijri & Banking Settlement",
+      "description": "Converts Saudi Umm al-Qura Hijri/Gregorian dates and computes T+1/T+2 banking settlement days for Saudi, Egypt, and UAE.",
+      "tags": [
+        "hijri",
+        "umm-alqura",
+        "fintech"
+      ]
+    }
+  ]
+}

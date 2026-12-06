@@ -1,0 +1,187 @@
+[
+  {
+    "id": "nbrain_tr_2026_01",
+    "type": "report",
+    "title": "Nabd Masr (Nadeem_CXR V8 SOTA): Multi-Label Clinical Chest Radiography Screening Reaching 94.99% Mean AUROC on VinDr-CXR",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-01",
+    "URL": "https://nadeembadr00.github.io/papers/nabd-masr-cxr-sota/"
+  },
+  {
+    "id": "nbrain_tr_2026_02",
+    "type": "report",
+    "title": "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-02",
+    "URL": "https://nadeembadr00.github.io/papers/zenodo-24876434-zatca-mcp/",
+    "DOI": "10.5281/zenodo.24876434"
+  },
+  {
+    "id": "nbrain_tr_2026_03",
+    "type": "report",
+    "title": "Deterministic Sub-Millimeter Float64 Cephalometric Geometry and Temperature-Scaled Thoracic AI Calibration in Clinical Workflows",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-03",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-03-cephtrace/"
+  },
+  {
+    "id": "nbrain_tr_2026_04",
+    "type": "report",
+    "title": "Cross-Runtime Sovereign Digital Compliance and Healthcare Interoperability in MENA: Unified Algorithms for Saudi ZATCA, Egypt ETA, UAE Peppol PINT-AE, NPHIES, and NABIDH",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-04",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-04-mena-interoperability/"
+  },
+  {
+    "id": "nbrain_tr_2026_05",
+    "type": "report",
+    "title": "Zero-Copy WebAssembly Execution for Deterministic Financial and Clinical Validation at the Browser Edge",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-05",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-05-webassembly-edge/"
+  },
+  {
+    "id": "nbrain_tr_2026_06",
+    "type": "report",
+    "title": "Unified Agentic Discovery via A2A v1.0 Agent Cards, MCP Server Manifests, W3C WebMCP, and Decentralized Web Identifiers",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-06",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-06-agentic-discovery/"
+  },
+  {
+    "id": "nbrain_tr_2026_07",
+    "type": "report",
+    "title": "Sovereign Cloud Landing Zones and Edge API Gateway Enforcement for Healthcare and FinTech under Saudi PDPL, UAE Federal Decree-Law 45, and HIPAA",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-07",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-07-sovereign-cloud-gateway/"
+  },
+  {
+    "id": "nbrain_tr_2026_08",
+    "type": "report",
+    "title": "Astronomical and Tabular Umm al-Qura Hijri Calendar Determinism and Multi-Market Settlement Arithmetic across GCC and Egyptian Financial Systems",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-08",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-08-umm-alqura-settlement/"
+  }
+]
