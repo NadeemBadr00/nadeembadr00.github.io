@@ -183,5 +183,97 @@
     "publisher": "NBrain AI Research Lab",
     "number": "NBRAIN-TR-2026-08",
     "URL": "https://nadeembadr00.github.io/papers/tr-2026-08-umm-alqura-settlement/"
+  },
+  {
+    "id": "nbrain_tr_2026_09",
+    "type": "report",
+    "title": "Cryptographic GitHub OIDC Publication of Sovereign MENA Healthcare and Tax Servers to the Official Model Context Protocol Registry",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-09",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-09-official-mcp-registry/"
+  },
+  {
+    "id": "nbrain_tr_2026_10",
+    "type": "report",
+    "title": "Reproducible Clinical Biostatistics and Cephalometric Geometry Across R, Julia, Python, Go, and C++20",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-10",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-10-r-julia-clinical-biostats/"
+  },
+  {
+    "id": "nbrain_tr_2026_11",
+    "type": "report",
+    "title": "Perceptual OKLab and OKLCH Color Science and WCAG Contrast Verification for Bilingual Arabic-English Interfaces",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-11",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-11-oklch-wcag/"
+  },
+  {
+    "id": "nbrain_tr_2026_12",
+    "type": "report",
+    "title": "Zero-Allocation Embedded Fiscal and Medical Edge Validation in Zig and Freestanding Systems",
+    "author": [
+      {
+        "family": "Badr El-Din",
+        "given": "Nadeem Mohamed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          6
+        ]
+      ]
+    },
+    "publisher": "NBrain AI Research Lab",
+    "number": "NBRAIN-TR-2026-12",
+    "URL": "https://nadeembadr00.github.io/papers/tr-2026-12-zig-embedded-edge/"
   }
 ]

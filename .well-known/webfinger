@@ -1,0 +1,26 @@
+{
+  "subject": "acct:nadeem@nadeembadr00.github.io",
+  "aliases": [
+    "https://nadeembadr.com/about/",
+    "https://nbra.in/",
+    "https://orcid.org/0009-0005-5836-2631",
+    "https://nadeembadr00.github.io/"
+  ],
+  "links": [
+    {
+      "rel": "http://webfinger.net/rel/profile-page",
+      "type": "text/html",
+      "href": "https://nadeembadr00.github.io/"
+    },
+    {
+      "rel": "self",
+      "type": "application/did+json",
+      "href": "https://nadeembadr00.github.io/.well-known/did.json"
+    },
+    {
+      "rel": "describedby",
+      "type": "application/json",
+      "href": "https://nadeembadr00.github.io/.well-known/agent-card.json"
+    }
+  ]
+}
